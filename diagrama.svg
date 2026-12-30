@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Diagrama da arquitetura AWS da Escola Tech Protagon">
+<rect width="1200" height="640" fill="#050505"/>
+<rect x="24" y="24" width="1152" height="592" rx="18" fill="#0a0a0a" stroke="#262626"/>
+<text x="60" y="82" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#e8e8e8">Escola Tech Protagon na AWS</text>
+<text x="60" y="116" font-family="Arial, sans-serif" font-size="19" fill="#7fd4ff">Arquitetura elástica e segura · Equipe Kadmus</text>
+<line x1="60" y1="140" x2="1140" y2="140" stroke="#00aaff" stroke-width="3"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="60" y="270" width="150" height="90" rx="12" fill="#04121f" stroke="#00aaff"/>
+<text x="135" y="308" font-size="20" font-weight="bold" fill="#e8e8e8">Aluno</text>
+<text x="135" y="336" font-size="15" fill="#9a9a9a">site e matrícula</text>
+<rect x="270" y="270" width="150" height="90" rx="12" fill="#06283d" stroke="#00aaff"/>
+<text x="345" y="308" font-size="20" font-weight="bold" fill="#e8e8e8">AWS WAF</text>
+<text x="345" y="336" font-size="15" fill="#7fd4ff">filtro de borda</text>
+<rect x="480" y="270" width="170" height="90" rx="12" fill="#06283d" stroke="#00aaff"/>
+<text x="565" y="308" font-size="20" font-weight="bold" fill="#e8e8e8">Balanceador</text>
+<text x="565" y="336" font-size="15" fill="#7fd4ff">Application Load Balancer</text>
+<rect x="710" y="190" width="200" height="90" rx="12" fill="#04121f" stroke="#00aaff"/>
+<text x="810" y="228" font-size="20" font-weight="bold" fill="#e8e8e8">EC2 Zona A</text>
+<text x="810" y="256" font-size="15" fill="#9a9a9a">sub-rede privada</text>
+<rect x="710" y="350" width="200" height="90" rx="12" fill="#04121f" stroke="#00aaff"/>
+<text x="810" y="388" font-size="20" font-weight="bold" fill="#e8e8e8">EC2 Zona B</text>
+<text x="810" y="416" font-size="15" fill="#9a9a9a">sub-rede privada</text>
+<text x="810" y="325" font-size="16" fill="#7fd4ff">Auto Scaling</text>
+<rect x="960" y="270" width="180" height="90" rx="12" fill="#06283d" stroke="#00aaff"/>
+<text x="1050" y="308" font-size="20" font-weight="bold" fill="#e8e8e8">RDS MySQL</text>
+<text x="1050" y="336" font-size="15" fill="#7fd4ff">Multi-AZ</text>
+<rect x="270" y="480" width="270" height="80" rx="12" fill="#0a0a0a" stroke="#262626"/>
+<text x="405" y="514" font-size="19" font-weight="bold" fill="#e8e8e8">Amazon GuardDuty</text>
+<text x="405" y="540" font-size="15" fill="#9a9a9a">detecção contínua de ameaças</text>
+<rect x="660" y="480" width="270" height="80" rx="12" fill="#0a0a0a" stroke="#262626"/>
+<text x="795" y="514" font-size="19" font-weight="bold" fill="#e8e8e8">Amazon CloudWatch</text>
+<text x="795" y="540" font-size="15" fill="#9a9a9a">métricas, logs e alarmes</text>
+</g>
+<g stroke="#00aaff" stroke-width="3" fill="none">
+<path d="M210 315 H262"/><path d="M420 315 H472"/>
+<path d="M650 300 C680 280 680 245 702 238"/>
+<path d="M650 330 C680 350 680 385 702 392"/>
+<path d="M910 250 C945 270 945 290 952 305"/>
+<path d="M910 380 C945 360 945 340 952 325"/>
+</g>
+<g fill="#00aaff"><circle cx="266" cy="315" r="5"/><circle cx="476" cy="315" r="5"/><circle cx="706" cy="237" r="5"/><circle cx="706" cy="393" r="5"/><circle cx="956" cy="306" r="5"/><circle cx="956" cy="324" r="5"/></g>
+</svg>
